@@ -1,0 +1,210 @@
+[
+ {
+  "id": 1,
+  "title": "Wings of Fire",
+  "author": "A.P.J. Abdul Kalam",
+  "category": "Biography",
+  "shelf": "A1-01",
+  "available": true
+ },
+ {
+  "id": 2,
+  "title": "Introduction to Algorithms",
+  "author": "Cormen, Leiserson, Rivest, Stein",
+  "category": "Computer Science",
+  "shelf": "CS-12",
+  "available": true
+ },
+ {
+  "id": 3,
+  "title": "Clean Code",
+  "author": "Robert C. Martin",
+  "category": "Computer Science",
+  "shelf": "CS-27",
+  "available": false
+ },
+ {
+  "id": 4,
+  "title": "Operating System Concepts",
+  "author": "Silberschatz, Galvin",
+  "category": "Computer Science",
+  "shelf": "CS-31",
+  "available": true
+ },
+ {
+  "id": 5,
+  "title": "Database System Concepts",
+  "author": "Silberschatz, Korth",
+  "category": "Computer Science",
+  "shelf": "CS-45",
+  "available": true
+ },
+ {
+  "id": 6,
+  "title": "Computer Networks",
+  "author": "Andrew S. Tanenbaum",
+  "category": "Computer Science",
+  "shelf": "CS-52",
+  "available": false
+ },
+ {
+  "id": 7,
+  "title": "Engineering Mathematics",
+  "author": "B.S. Grewal",
+  "category": "Mathematics",
+  "shelf": "MA-08",
+  "available": true
+ },
+ {
+  "id": 8,
+  "title": "Higher Engineering Mathematics",
+  "author": "B.V. Ramana",
+  "category": "Mathematics",
+  "shelf": "MA-15",
+  "available": true
+ },
+ {
+  "id": 9,
+  "title": "Concepts of Physics",
+  "author": "H.C. Verma",
+  "category": "Physics",
+  "shelf": "PH-04",
+  "available": true
+ },
+ {
+  "id": 10,
+  "title": "Fundamentals of Physics",
+  "author": "Halliday, Resnick",
+  "category": "Physics",
+  "shelf": "PH-19",
+  "available": false
+ },
+ {
+  "id": 11,
+  "title": "Organic Chemistry",
+  "author": "Morrison, Boyd",
+  "category": "Chemistry",
+  "shelf": "CH-11",
+  "available": true
+ },
+ {
+  "id": 12,
+  "title": "The Discovery of India",
+  "author": "Jawaharlal Nehru",
+  "category": "History",
+  "shelf": "HS-03",
+  "available": true
+ },
+ {
+  "id": 13,
+  "title": "India After Gandhi",
+  "author": "Ramachandra Guha",
+  "category": "History",
+  "shelf": "HS-22",
+  "available": false
+ },
+ {
+  "id": 14,
+  "title": "Ponniyin Selvan",
+  "author": "Kalki Krishnamurthy",
+  "category": "Literature",
+  "shelf": "LT-07",
+  "available": true
+ },
+ {
+  "id": 15,
+  "title": "Godan",
+  "author": "Munshi Premchand",
+  "category": "Literature",
+  "shelf": "LT-14",
+  "available": true
+ },
+ {
+  "id": 16,
+  "title": "The God of Small Things",
+  "author": "Arundhati Roy",
+  "category": "Literature",
+  "shelf": "LT-29",
+  "available": true
+ },
+ {
+  "id": 17,
+  "title": "Malgudi Days",
+  "author": "R.K. Narayan",
+  "category": "Literature",
+  "shelf": "LT-33",
+  "available": false
+ },
+ {
+  "id": 18,
+  "title": "The Guide",
+  "author": "R.K. Narayan",
+  "category": "Literature",
+  "shelf": "LT-34",
+  "available": true
+ },
+ {
+  "id": 19,
+  "title": "Rich Dad Poor Dad",
+  "author": "Robert Kiyosaki",
+  "category": "Finance",
+  "shelf": "FN-02",
+  "available": true
+ },
+ {
+  "id": 20,
+  "title": "Principles of Management",
+  "author": "Koontz, Weihrich",
+  "category": "Management",
+  "shelf": "MG-06",
+  "available": true
+ },
+ {
+  "id": 21,
+  "title": "Marketing Management",
+  "author": "Philip Kotler",
+  "category": "Management",
+  "shelf": "MG-18",
+  "available": false
+ },
+ {
+  "id": 22,
+  "title": "Thinking, Fast and Slow",
+  "author": "Daniel Kahneman",
+  "category": "Psychology",
+  "shelf": "PS-05",
+  "available": true
+ },
+ {
+  "id": 23,
+  "title": "Sapiens",
+  "author": "Yuval Noah Harari",
+  "category": "History",
+  "shelf": "HS-30",
+  "available": true
+ },
+ {
+  "id": 24,
+  "title": "Atomic Habits",
+  "author": "James Clear",
+  "category": "Self Help",
+  "shelf": "SH-09",
+  "available": true
+ },
+ {
+  "id": 25,
+  "title": "Python Crash Course",
+  "author": "Eric Matthes",
+  "category": "Computer Science",
+  "shelf": "CS-60",
+  "available": true
+ },
+ {
+  "id": 26,
+  "title": "Artificial Intelligence: A Modern Approach",
+  "author": "Russell, Norvig",
+  "category": "Computer Science",
+  "shelf": "CS-71",
+  "available": false
+ }
+]

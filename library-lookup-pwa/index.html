@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LibLookup - Library Book Search</title>
+<meta name="theme-color" content="#4338ca">
+<meta name="description" content="Search library books, check availability and shelf location - works offline.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>📚 LibLookup</h1>
+  <span id="status" class="badge">Online</span>
+  <button id="installBtn" hidden>Install</button>
+</header>
+<main>
+  <div class="card">
+    <input id="q" type="search" placeholder="Search title or author..." autocomplete="off">
+    <div class="filters">
+      <select id="cat"><option value="">All categories</option></select>
+      <select id="avail">
+        <option value="">Any status</option><option value="yes">Available</option><option value="no">Issued</option>
+      </select>
+    </div>
+    <div class="tabs">
+      <button id="tabAll" class="tab on">All books</button>
+      <button id="tabFav" class="tab">⭐ Saved (<span id="favCount">0</span>)</button>
+    </div>
+  </div>
+  <p id="count" class="muted"></p>
+  <ul id="results"></ul>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
